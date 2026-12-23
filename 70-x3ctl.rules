@@ -1,0 +1,2 @@
+# Attack Shark X3: grant the active local user access (receiver fa60, cable fa61).
+SUBSYSTEM=="hidraw", ATTRS{idVendor}=="1d57", ATTRS{idProduct}=="fa60|fa61", MODE="0660", TAG+="uaccess"

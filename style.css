@@ -1,0 +1,60 @@
+/* Synapco, authco night: ground, surface, raised and one periwinkle light. */
+:root {
+  --window-bg-color: #0b0d1c; --window-fg-color: #ffffff;
+  --view-bg-color: #0b0d1c; --view-fg-color: #ffffff;
+  --headerbar-bg-color: #0b0d1c; --headerbar-backdrop-color: #0b0d1c; --headerbar-shade-color: transparent;
+  --card-bg-color: #15172b; --card-fg-color: #ffffff; --card-shade-color: #1c1f32;
+  --popover-bg-color: #262940; --popover-fg-color: #ffffff; --dialog-bg-color: #15172b;
+  --accent-bg-color: #9ba0ff; --accent-fg-color: #0b0d1c; --accent-color: #9ba0ff;
+}
+window { font-family: "Schibsted Grotesk"; font-size: 14px; }
+headerbar { background: #0b0d1c; box-shadow: none; min-height: 56px; border-bottom: 1px solid #1c1f32; }
+.sidebar { background: #0b0d1c; border-right: 1px solid #1c1f32; padding: 20px 12px 16px; }
+.wordmark { font-family: Antonio; font-weight: 300; font-size: 24px; letter-spacing: 0.02em; margin: 0 10px 18px; }
+.title-1 { font-family: Antonio; font-weight: 300; font-size: 32px; letter-spacing: 0.01em; }
+.finding { color: #bbbdca; }
+.note, .faint { color: #9597a5; font-size: 12px; }
+.figure { font-family: "Martian Mono"; font-variation-settings: "wdth" 80; font-size: 13px; }
+.figure-lead { font-family: "Martian Mono"; font-variation-settings: "wdth" 80; font-size: 32px; letter-spacing: -0.02em; }
+spinbutton text { font-family: "Martian Mono"; font-variation-settings: "wdth" 80; font-size: 13px; }
+
+list.nav { background: none; }
+list.nav > row { min-height: 32px; padding: 0 12px; margin: 1px 0; border-radius: 999px; color: #bbbdca; }
+list.nav > row:hover { background: #15172b; }
+list.nav > row:selected { background: alpha(#9ba0ff, 0.16); color: #ffffff; font-weight: 500; }
+
+preferencesgroup .heading { font-size: 16px; font-weight: 600; }
+preferencesgroup .description, preferencesgroup .body { color: #9597a5; font-size: 12px; }
+list.boxed-list, .panel { background: #15172b; border-radius: 20px; box-shadow: none; border: none; }
+list.boxed-list > row { border-color: #1c1f32; padding-left: 8px; padding-right: 8px; }
+list.boxed-list > row:first-child { border-top-left-radius: 20px; border-top-right-radius: 20px; }
+list.boxed-list > row:last-child { border-bottom-left-radius: 20px; border-bottom-right-radius: 20px; }
+.panel { padding: 22px; }
+
+button.primary { background: #ffffff; color: #000000; border-radius: 999px; min-height: 36px; padding: 0 16px; font-weight: 500; }
+button.primary:hover { background: #e6e6e6; }
+button.primary:active { margin-top: 1px; margin-bottom: -1px; }
+button.primary:disabled { background: #262940; color: #9597a5; opacity: 1; }
+button.ghost { background: none; color: #bbbdca; font-weight: 400; border-radius: 999px; min-height: 32px; padding: 0 12px; }
+button.ghost:hover { background: #15172b; color: #ffffff; }
+button.ghost:checked { background: alpha(#9ba0ff, 0.16); color: #ffffff; }
+row dropdown > button, row entry { border-radius: 999px; background: #262940; padding-left: 14px; padding-right: 14px; }
+button:focus-visible, row:focus-visible, entry:focus-within, switch:focus-visible, a:focus-visible {
+  outline: 2px solid #ffffff; outline-offset: 2px;
+}
+.link { color: #bbbdca; font-size: 12px; padding: 0 12px; min-height: 28px; border-radius: 999px; }
+.link:hover { color: #ffffff; background: #15172b; }
+
+.pill { border-radius: 999px; min-height: 22px; padding: 0 10px; font-size: 12px; background: #262940; color: #bbbdca; }
+.pill.ok { background: #12291c; color: #3fc07a; }
+.pill.warn { background: #2b2414; color: #e5a93b; }
+.pill.critical { background: #2c1a20; color: #f28a9b; }
+
+levelbar block { min-height: 10px; border-radius: 999px; margin: 0 2px; border: none; box-shadow: none; }
+levelbar block.empty { background: #262940; }
+levelbar block.filled { background: #9ba0ff; }
+banner > revealer > widget { background: #262940; color: #ffffff; }
+toast { background: #262940; color: #ffffff; border-radius: 14px; box-shadow: none; }
+preferencesgroup .description, preferencesgroup .dimmed, preferencesgroup .dim-label { opacity: 1; }
+row dropdown > button, row dropdown > button label { font-weight: 400; }
+headerbar .start { margin-left: 16px; }
